@@ -3,11 +3,11 @@
   "positions": [],
   "consec_losses": {},
   "cooldown_until": {},
-  "day": "2026-12-07",
+  "day": "2026-12-08",
   "day_start_equity": 10000.0,
   "day_pnl": 0.0,
   "guard_until": 0,
   "peak_equity": 10000.0,
   "mode": "v2",
-  "updated": "2026-12-07 21:04:47 UTC"
+  "updated": "2026-12-08 00:05:30 UTC"
 }
