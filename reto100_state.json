@@ -3,12 +3,12 @@
   "positions": [],
   "status": "alive",
   "peak_equity": 101.93180634629542,
-  "last_candle": 1797883200000,
+  "last_candle": 1797897600000,
   "trades": 9,
   "wins": 3,
   "losses": 6,
   "born": "2026-10-22 22:16:25 UTC",
   "died": null,
   "death_reason": null,
-  "updated": "2026-12-22 03:47:45 UTC"
+  "updated": "2026-12-22 06:28:12 UTC"
 }
