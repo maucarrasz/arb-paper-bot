@@ -1,1 +1,2 @@
 symbol,open_ts,close_ts,entry_px,exit_px,qty,notional,pnl_usd,pnl_pct,exit_reason,fees_usd
+BTCUSDT,2026-12-30 23:59,2026-12-31 15:59,50024.97999,50293.392538,0.050000020000008,2501.25,8.4,0.34,chandelier,5.02

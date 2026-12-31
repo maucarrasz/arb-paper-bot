@@ -1,26 +1,17 @@
 {
-  "cash": 7496.248750000001,
-  "positions": [
-    {
-      "symbol": "BTCUSDT",
-      "entry_time": 1798675199999,
-      "entry_px": 50024.97999,
-      "qty": 0.050000020000008,
-      "stop": 49351.52907828558,
-      "target": 24.999989999996615,
-      "reasons": "plan: entrada 49999.98, stop 49326.53 (-1.5*ATR), salida por Chandelier 2.5*ATR trailing",
-      "fees": 2.50125,
-      "atr": 448.9672744762793,
-      "max_high": 51440.97
-    }
-  ],
-  "consec_losses": {},
-  "cooldown_until": {},
+  "cash": 10008.40471213061,
+  "positions": [],
+  "consec_losses": {
+    "BTCUSDT": 0
+  },
+  "cooldown_until": {
+    "BTCUSDT": 1798739999999
+  },
   "day": "2026-12-31",
   "day_start_equity": 10000.0,
-  "day_pnl": 0.0,
+  "day_pnl": 8.4,
   "guard_until": 0,
   "peak_equity": 10000.0,
   "mode": "v2",
-  "updated": "2026-12-31 07:51:20 UTC"
+  "updated": "2026-12-31 16:15:40 UTC"
 }
