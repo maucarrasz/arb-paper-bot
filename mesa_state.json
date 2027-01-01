@@ -7,11 +7,11 @@
   "cooldown_until": {
     "BTCUSDT": 1798739999999
   },
-  "day": "2026-12-31",
-  "day_start_equity": 10000.0,
-  "day_pnl": 8.4,
+  "day": "2027-01-01",
+  "day_start_equity": 10008.40471213061,
+  "day_pnl": 0.0,
   "guard_until": 0,
   "peak_equity": 10000.0,
   "mode": "v2",
-  "updated": "2026-12-31 22:35:58 UTC"
+  "updated": "2027-01-01 03:42:20 UTC"
 }
